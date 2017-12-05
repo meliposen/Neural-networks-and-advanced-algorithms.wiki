@@ -51,7 +51,7 @@ Mer konkret kan vi bruke denne teknologien til:
 - Computer vision (datasyn)
 - Hjelpemiddel innen utdanning (intelligente læringssystem).
 
-* Datamaskin
+* Datamaskinen
 ** Klassisk datamaskinarkitektur
 - Von Neumann-arkitektur
   - Prosessoren var bygget opp av dyre kompnenter (radiorør).
@@ -63,4 +63,5 @@ Resultatet var en todelt arkitektur, med en flaskehals (overføringen mellom del
 Svaret på problemet er å kvitte seg med von Neumann-arkitekturen og bygge datamaskiner der prosessor og hukommelse utgjør en /enhet/. Kunstige nevrale nett er i sin natur parallelle og derfor tilpasset denne utviklingen. En måte å parallell-prosessere et bilde på kan være at hver pixel i bildet kan prosesseres av hver sin prosessor. Dette krever potensielt enorme mengder med prosessorer. Man kan også la flere pixler prosesseres av samme prosessor, men mye av den tid beregningene vil ta skyldes likevel kommunikasjon mellom prosessorene.
 
 * En introduksjon til nevrale nettverk
+Består av hovedtyper:
 
