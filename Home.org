@@ -1,6 +1,0 @@
-#+setupfile: ~/Dropbox/preamble/preambleNO.org
-#+Author:
-#+Date:
-#+Title:
-[[./nevrale-nett]]
-[[./avanserte-algoritmer]]
