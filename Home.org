@@ -1,49 +1,7 @@
-#+setupfile: ~/Dropbox/preamble/preambleNO.org
+[[#+setupfile: ~/Dropbox/preamble/preambleNO.org
 #+Author:
 #+Date:
 #+Title:
-*Sammendrag fra - Nevrale nettverk, fuzzy logikk og genetiske algoritmer av Terje Kristensen*
 
-*Forord*
-
-Boken gir en innføring i områder av databehandling som har blitt inspirert av prisipper fra biologi. (Merk at det finnes ingen bevis for at hjernen faktisk virker på denne måten. Systemene har fått enkelte navn etter, og metoder har blitt utviklet med inspirasjon fra, biologiske prinsipper.) En fordel med slike datasystemer er at de ofte er mer fleksible, robuste og feiltolerante enn konvensjonelle datasystem.
-
-* Hjernen og det biologiske nevron
-
-Datasystemer som har tatt /inspirasjon/ fra hjernens /evne/ til tilpasning og læring viser seg å være gode til å løse noen typer problemer som er vanskelig eller umulig å løse med tradisjonelle datasystem. Et nøkkelord for disse systemene er /distribuert/ prosessering som gjør at slike system er mer robuste og feiltolerante enn konvensjonelle datasystem. Den distributive representasjonen av kunnskap i nevrale nettverk fører til system med innebygde læringsmekanismer. Kunstige nevrale nettverk er i stand til å lære fra erfaring, foreta generalisering og oppdage felles trekk i en datamengde.
-
-# From the book - Deep Learning with Python by FRANÇOIS CHOLLET
-# In deep learning, these layered representations are (almost always) learned via models called neural networks, structured in literal layers stacked on top of each other. The term neural network is a reference to neurobiology, but although some of the central concepts in deep learning were developed in part by drawing inspiration from our understanding of the brain, deep-learning models are not models of the brain. There’s no evidence that the brain implements anything like the learning mechanisms used in modern deep-learning models. You may come across pop-science articles proclaiming that deep learning works like the brain or was modeled after the brain, but that isn’t the case. It would be confusing and counterproductive for newcomers to the field to think of deep learning as being in any way related to neurobiology; you don’t need that shroud of “just like our minds” mystique and mystery, and you may as well forget anything you may have read about hypothetical links between deep learning and biology. For our purposes, deep learning is a mathematical framework for learning representations from data.
-
-** Læring
-Læring er et komplekst fenomen som omfatter mange aspekter, som:
-- tilegnelse av kunnskap.
-- utvikling av stadig bedre og mer effektiv evne til å /løse problemer/
-- utvikling og forbedring av nye ferdigheter
-- oppdagelse av nye teorier
-
-** Kunnskap
-
-Kunnskap kan lagres, flyttes, gjenfinnes og prosesseres. Kunnskap kan lagres på forskjellige medier, som bøker, video osv. Kunnskap kan representeres på forskjellige måter. Et språk er en vilkårlig representasjon av kunnskap. Kunnskap om indre relasjoner, kategorier og helhet er viktig når man prosesserer informasjon. Kunnskap har struktur, men kan man strukturere noe uten å ha kjennskap til hvordan det skal brukes?
-
-Når vi skal løse problemer med datamaskiner er det noen spørsmål som er viktige:
-- hva slags kunnskap trenger vi?
-- hvordan skal kunnskapen representeres?
-- hvor mye kunnskap og hvilken type kunnskap (domenekunnskap) trenger vi? 
-
-** Maskinlæring
-
-Å implementere en /generell evne/ til å lære i maskiner er vi langt fra å oppnå. Maskinlæring har blitt forklart slik:
-- Ethvert system som kan forbedre sin ytelse
-- Organisering av erfaringsbasert kunnskap
-
-Hovedgrunnen til å ønske at maskiner skal lære er for å oppnå en automatisk utvikling av kunnskapsbaserte systemer. Maskinlæring består dermed i:
-
-#+Begin_verse
-Å utvikle metoder og teknikker som gjør en datamaskin i stand til å oppdatere sin egen kunnskap og problemløsningsevne. 
-#+End_verse
-
-
-
-** Det biologiske nevron
-
+./nevrale-nett]]
+[[./avanserte-algoritmer]]

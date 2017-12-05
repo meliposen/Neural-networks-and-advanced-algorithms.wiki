@@ -1,0 +1,4 @@
+#+setupfile: ~/Dropbox/preamble/preambleNO.org
+#+Author:
+#+Date:
+#+Title:
