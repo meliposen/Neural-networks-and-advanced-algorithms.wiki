@@ -1,4 +1,7 @@
 #+setupfile: ~/Dropbox/preamble/preambleNO.org
+#+Author:
+#+Date:
+#+Title:
 *Sammendrag fra - Nevrale nettverk, fuzzy logikk og genetiske algoritmer av Terje Kristensen*
 
 *Forord*
@@ -34,7 +37,13 @@ Når vi skal løse problemer med datamaskiner er det noen spørsmål som er vikt
 - Ethvert system som kan forbedre sin ytelse
 - Organisering av erfaringsbasert kunnskap
 
-Hovedgrunnen til å ønske at maskiner skal lære er for å oppnå en automatisk utvikling av kunnskapsbaserte systemer.
+Hovedgrunnen til å ønske at maskiner skal lære er for å oppnå en automatisk utvikling av kunnskapsbaserte systemer. Maskinlæring består dermed i:
+
+#+Begin_verse
+Å utvikle metoder og teknikker som gjør en datamaskin i stand til å oppdatere sin egen kunnskap og problemløsningsevne. 
+#+End_verse
+
+
 
 ** Det biologiske nevron
 
