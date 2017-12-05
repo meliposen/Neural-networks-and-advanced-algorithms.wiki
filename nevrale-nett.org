@@ -39,11 +39,9 @@ Når vi skal løse problemer med datamaskiner er det noen spørsmål som er vikt
 
 Hovedgrunnen til å ønske at maskiner skal lære er for å oppnå en automatisk utvikling av kunnskapsbaserte systemer. Maskinlæring består dermed i:
 
-#+Begin_verse
+#+BEGIN_VERSE
 Å utvikle metoder og teknikker som gjør en datamaskin i stand til å oppdatere sin egen kunnskap og problemløsningsevne. 
-#+End_verse
-
-
+#+END_VERSE
 
 ** Det biologiske nevron
 
