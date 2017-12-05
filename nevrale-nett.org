@@ -1,7 +1,7 @@
 #+setupfile: ~/Dropbox/preamble/preambleNO.org
 #+Author:
 #+Date:
-#+Title:
+#+Title: Nevrale Nett
 *Sammendrag fra - Nevrale nettverk, fuzzy logikk og genetiske algoritmer av Terje Kristensen*
 
 *Forord*
@@ -18,6 +18,8 @@ Datasystemer som har tatt /inspirasjon/ fra hjernens /evne/ til tilpasning og l�
 ** Læring
 Læring er et komplekst fenomen som omfatter mange aspekter, som:
 - tilegnelse av kunnskap.
+  - Deklarativ: Hva (fakta og regler).
+  - Prosedural: Hvordan (algoritmer).
 - utvikling av stadig bedre og mer effektiv evne til å /løse problemer/
 - utvikling og forbedring av nye ferdigheter
 - oppdagelse av nye teorier
@@ -39,9 +41,26 @@ Når vi skal løse problemer med datamaskiner er det noen spørsmål som er vikt
 
 Hovedgrunnen til å ønske at maskiner skal lære er for å oppnå en automatisk utvikling av kunnskapsbaserte systemer. Maskinlæring består dermed i:
 
-#+BEGIN_VERSE
-Å utvikle metoder og teknikker som gjør en datamaskin i stand til å oppdatere sin egen kunnskap og problemløsningsevne. 
-#+END_VERSE
+"Å utvikle metoder og teknikker som gjør en datamaskin i stand til å oppdatere sin egen kunnskap og problemløsningsevne."
 
-** Det biologiske nevron
+Mer konkret kan vi bruke denne teknologien til:
+- Mønstergjenkjenning
+- Talegjenkjenning
+- Data mining (datautvinning, eller kunnskapsfunn i databaser) vil si å gjennomgå store, eksisterende databaser for å generere ny informasjon. Hovedmålet med data-utvinningsprosessen er å hente ut informasjon fra datasett og transformere det til en forståelig struktur for videre bruk.[fn::https://no.wikipedia.org/wiki/Data_mining]
+- Robotikk
+- Computer vision (datasyn)
+- Hjelpemiddel innen utdanning (intelligente læringssystem).
+
+* Datamaskin
+** Klassisk datamaskinarkitektur
+- Von Neumann-arkitektur
+  - Prosessoren var bygget opp av dyre kompnenter (radiorør).
+  - Hukommelsen var laget av billige komponeneter.
+Resultatet var en todelt arkitektur, med en flaskehals (overføringen mellom delene), som i dag ikke kan rettferdiggjøres.
+
+** Samtidighet er løsningen
+
+Svaret på problemet er å kvitte seg med von Neumann-arkitekturen og bygge datamaskiner der prosessor og hukommelse utgjør en /enhet/. Kunstige nevrale nett er i sin natur parallelle og derfor tilpasset denne utviklingen. En måte å parallell-prosessere et bilde på kan være at hver pixel i bildet kan prosesseres av hver sin prosessor. Dette krever potensielt enorme mengder med prosessorer. Man kan også la flere pixler prosesseres av samme prosessor, men mye av den tid beregningene vil ta skyldes likevel kommunikasjon mellom prosessorene.
+
+* En introduksjon til nevrale nettverk
 
