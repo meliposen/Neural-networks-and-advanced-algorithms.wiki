@@ -1,4 +1,5 @@
-# Sammendrag fra - Nevrale nettverk, fuzzy logikk og genetiske algoritmer av Terje Kristensen 
+#+setupfile: ~/Dropbox/preamble/preambleNO.org
+*Sammendrag fra - Nevrale nettverk, fuzzy logikk og genetiske algoritmer av Terje Kristensen*
 
 *Forord*
 
@@ -20,11 +21,20 @@ Læring er et komplekst fenomen som omfatter mange aspekter, som:
 
 ** Kunnskap
 
-Hvordan kan vi /beskrive/, /lagre/ og /gjenfinne/ kunnskap? Kunnskap lagres på forskjellige medier, som bøker, video osv.
+Kunnskap kan lagres, flyttes, gjenfinnes og prosesseres. Kunnskap kan lagres på forskjellige medier, som bøker, video osv. Kunnskap kan representeres på forskjellige måter. Et språk er en vilkårlig representasjon av kunnskap. Kunnskap om indre relasjoner, kategorier og helhet er viktig når man prosesserer informasjon. Kunnskap har struktur, men kan man strukturere noe uten å ha kjennskap til hvordan det skal brukes?
 
-** Informasjon
+Når vi skal løse problemer med datamaskiner er det noen spørsmål som er viktige:
+- hva slags kunnskap trenger vi?
+- hvordan skal kunnskapen representeres?
+- hvor mye kunnskap og hvilken type kunnskap (domenekunnskap) trenger vi? 
 
 ** Maskinlæring
+
+Å implementere en /generell evne/ til å lære i maskiner er vi langt fra å oppnå. Maskinlæring har blitt forklart slik:
+- Ethvert system som kan forbedre sin ytelse
+- Organisering av erfaringsbasert kunnskap
+
+Hovedgrunnen til å ønske at maskiner skal lære er for å oppnå en automatisk utvikling av kunnskapsbaserte systemer.
 
 ** Det biologiske nevron
 
