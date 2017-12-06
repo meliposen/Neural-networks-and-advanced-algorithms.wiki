@@ -46,7 +46,7 @@ Hovedgrunnen til å ønske at maskiner skal lære er for å oppnå en automatisk
 Mer konkret kan vi bruke denne teknologien til:
 - Mønstergjenkjenning
 - Talegjenkjenning
-- Data mining (datautvinning, eller kunnskapsfunn i databaser) vil si å gjennomgå store, eksisterende databaser for å generere ny informasjon. Hovedmålet med data-utvinningsprosessen er å hente ut informasjon fra datasett og transformere det til en forståelig struktur for videre bruk.[fn::https://no.wikipedia.org/wiki/Data_mining]
+- Data mining (datautvinning, eller kunnskapsfunn i databaser) vil si å gjennomgå store, eksisterende databaser for å generere ny informasjon. Hovedmålet med data-utvinningsprosessen er å hente ut informasjon fra datasett og transformere det til en forståelig struktur for videre bruk. [fn::https://no.wikipedia.org/wiki/Data_mining]
 - Robotikk
 - Computer vision (datasyn)
 - Hjelpemiddel innen utdanning (intelligente læringssystem).
@@ -62,6 +62,24 @@ Resultatet var en todelt arkitektur, med en flaskehals (overføringen mellom del
 
 Svaret på problemet er å kvitte seg med von Neumann-arkitekturen og bygge datamaskiner der prosessor og hukommelse utgjør en /enhet/. Kunstige nevrale nett er i sin natur parallelle og derfor tilpasset denne utviklingen. En måte å parallell-prosessere et bilde på kan være at hver pixel i bildet kan prosesseres av hver sin prosessor. Dette krever potensielt enorme mengder med prosessorer. Man kan også la flere pixler prosesseres av samme prosessor, men mye av den tid beregningene vil ta skyldes likevel kommunikasjon mellom prosessorene.
 
-* En introduksjon til nevrale nettverk
-Består av hovedtyper:
+Noen av utfordringene samtidighet:
+- Hvordan skal vi dele opp problemene i mange deler som kan prosesseres parallellt.
+- Hvordan koordinerer vi alle prosessorene. 
 
+* En introduksjon til nevrale nettverk
+- Består av to hovedtyper:
+  - Spissdannende nevrale nett (Spiking neural network)
+  - Ikke-spissdannende nevrale nett (non-spiking neural network)
+- Det kan være enklere å bruke spissdannende nevrale nett når en forholder seg til informasjon om tid, men de er vanskelige å modelere og beskrive matematisk.
+- Vi kommer her til å fokusere på ikke-spissdannende nettverk.
+
+** Nevrale nett og læring
+- Når er det hensiktsmessig å bruke nevrale nett?
+  - Når output er diskrete eller reelle tall
+  - Når output er en vektor
+  - Når dataen inneholder støy
+  - Vi ikke vet hvilken form ønsket funksjon (target function) skal ha
+- Eksempler
+  - Talegjenkjenning
+  - Klassifiering av bilder
+  - Spådommer innen økonomi
