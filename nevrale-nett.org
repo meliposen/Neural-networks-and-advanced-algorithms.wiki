@@ -6,7 +6,7 @@
 
 *Forord*
 
-Boken gir en innføring i områder av databehandling som har blitt inspirert av prisipper fra biologi. (Merk at det finnes ingen bevis for at hjernen faktisk virker på denne måten. Systemene har fått enkelte navn etter, og metoder har blitt utviklet med inspirasjon fra, biologiske prinsipper.) En fordel med slike datasystemer er at de ofte er mer fleksible, robuste og feiltolerante enn konvensjonelle datasystem.
+Boken gir en innføring i områder av databehandling som har blitt inspirert av prinsipper fra biologi. (Merk at det finnes ingen bevis for at hjernen faktisk virker på denne måten. Systemene har fått enkelte navn etter, og metoder har blitt utviklet med inspirasjon fra, biologiske prinsipper.) En fordel med slike datasystemer er at de ofte er mer fleksible, robuste og feiltolerante enn konvensjonelle datasystem.
 
 * Hjernen og det biologiske nevron
 
@@ -36,7 +36,7 @@ Når vi skal løse problemer med datamaskiner er det noen spørsmål som er vikt
 ** Maskinlæring
 
 Å implementere en /generell evne/ til å lære i maskiner er vi langt fra å oppnå. Maskinlæring har blitt forklart slik:
-- Ethvert system som kan forbedre sin ytelse
+- Et hvert system som kan forbedre sin ytelse
 - Organisering av erfaringsbasert kunnskap
 
 Hovedgrunnen til å ønske at maskiner skal lære er for å oppnå en automatisk utvikling av kunnskapsbaserte systemer. Maskinlæring består dermed i:
@@ -49,18 +49,18 @@ Mer konkret kan vi bruke denne teknologien til:
 - Data mining (datautvinning, eller kunnskapsfunn i databaser) vil si å gjennomgå store, eksisterende databaser for å generere ny informasjon. Hovedmålet med data-utvinningsprosessen er å hente ut informasjon fra datasett og transformere det til en forståelig struktur for videre bruk.[fn::https://no.wikipedia.org/wiki/Data_mining]
 - Robotikk
 - Computer vision (datasyn)
-- Hjelpemiddel innen utdanning (intelligente læringssystem).
+- Hjelpemiddel innen utdanning (intelligente opplæringssystem).
 
 * Datamaskinen
 ** Klassisk datamaskinarkitektur
 - Von Neumann-arkitektur
-  - Prosessoren var bygget opp av dyre kompnenter (radiorør).
-  - Hukommelsen var laget av billige komponeneter.
+  - Prosessoren var bygget opp av dyre komponenter (radiorør).
+  - Hukommelsen var laget av billige komponenter.
 Resultatet var en todelt arkitektur, med en flaskehals (overføringen mellom delene), som i dag ikke kan rettferdiggjøres.
 
 ** Samtidighet er løsningen
 
-Svaret på problemet er å kvitte seg med von Neumann-arkitekturen og bygge datamaskiner der prosessor og hukommelse utgjør en /enhet/. Kunstige nevrale nett er i sin natur parallelle og derfor tilpasset denne utviklingen. En måte å parallell-prosessere et bilde på kan være at hver pixel i bildet kan prosesseres av hver sin prosessor. Dette krever potensielt enorme mengder med prosessorer. Man kan også la flere pixler prosesseres av samme prosessor, men mye av den tid beregningene vil ta skyldes likevel kommunikasjon mellom prosessorene.
+Svaret på problemet er å kvitte seg med von Neumann-arkitekturen og bygge datamaskiner der prosessor og hukommelse utgjør en /enhet/. Kunstige nevrale nett er i sin natur parallelle og derfor tilpasset denne utviklingen. En måte å parallell-prosessere et bilde på kan være at hver piksel i bildet kan prosesseres av hver sin prosessor. Dette krever potensielt enorme mengder med prosessorer. Man kan også la flere piksler prosesseres av samme prosessor, men mye av den tid beregningene vil ta skyldes likevel kommunikasjon mellom prosessorene.
 
 * En introduksjon til nevrale nettverk
 Består av hovedtyper:
