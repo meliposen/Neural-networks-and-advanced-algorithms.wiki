@@ -66,20 +66,48 @@ Noen av utfordringene samtidighet:
 - Hvordan skal vi dele opp problemene i mange deler som kan prosesseres parallellt.
 - Hvordan koordinerer vi alle prosessorene. 
 
-* En introduksjon til nevrale nettverk
+* Kunstige nevrale nett (Artificial Neural Networks - ANN)
 - Består av to hovedtyper:
   - Spissdannende nevrale nett (Spiking neural network)
   - Ikke-spissdannende nevrale nett (non-spiking neural network)
 - Det kan være enklere å bruke spissdannende nevrale nett når en forholder seg til informasjon om tid, men de er vanskelige å modelere og beskrive matematisk.
 - Vi kommer her til å fokusere på ikke-spissdannende nettverk.
 
-** Nevrale nett og læring
+- *Motivasjon*: Å løse problemer som er vanskelig å løse med konvensjonelle metoder
+- Fremtidens datamaskiner utvikles fra disse prinsipper:
+  - ANN (karakteristisk for ANN er det store antallet prosesseringselementer (PE))
+  - Distribuert/parallell prosessering
+- Disse systemene kalles konneksjonistiske system
+
+- ANN:
+  - Ikke-lineært system
+  - Hver enhet er enkel, men danner til sammen et komplekst system
+  - Uten et sentralt kontrollsystem
+  - Kunnskapen ligger /i/ nettverket (i vektene mellom nevronene/prosesseringselementene)
+
 - Når er det hensiktsmessig å bruke nevrale nett?
   - Når output er diskrete eller reelle tall
   - Når output er en vektor
   - Når dataen inneholder støy
-  - Vi ikke vet hvilken form ønsket funksjon (target function) skal ha
-- Eksempler
-  - Talegjenkjenning
-  - Klassifiering av bilder
-  - Spådommer innen økonomi
+    - (pga stor grad av redundans i koblingene mellom nodene)
+  - Når vi ikke vet hvilken form ønsket funksjon (target function) skal ha 
+    # form of target function is unknown
+  - Et viktig bruksområde er assosiasjonsminne, hvor et komplett bilde kan gjenskapes av kun deler av bildet.
+
+** Historikk
+
+- Første model av et "nevron" - 1943 (McColloch og Pitts)
+- Første ANN - 1957 (Rosenblatt)
+- Nedtur (AI winter) - 1969 (Minsky og Papert)
+- Backpropagation algoritmen - 1986
+
+** Kunstig nevron
+
+Eksempel:
+- x_1, x_2, ..., x_m --- input til et kunstig nevron
+- \theta --- nevronets grenseverdi
+- w_1, w_2, ..., w_m --- vekter
+
+Hver vekt (w_i) assosieres med input (x_i). Nevronet vil ``fyre'' hvis:
+
+x_{1}w_{1} + x_{2}w_2 + ... x_{m}w_m = \sum x_{i}w_i \gt \theta
