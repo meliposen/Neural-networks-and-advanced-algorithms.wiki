@@ -93,6 +93,9 @@ Noen av utfordringene samtidighet:
     # form of target function is unknown
   - Et viktig bruksområde er assosiasjonsminne, hvor et komplett bilde kan gjenskapes av kun deler av bildet.
 
+- Nettverket kan overlære. Altså læree spesifikke eksempler i motsetning til generelle strukturer. (F.eks hvis testdataen er en del av treningsdataen).
+- Mulig ulempe ved ANN: Man vet ikke på forhånd hvor lang tid det tar å trene nettverket. Nettverket finner ikke nødvendigvis en løsning på problemet. 
+
 ** Historikk
 
 - Første model av et "nevron" - 1943 (McColloch og Pitts)
@@ -113,7 +116,9 @@ x_{1}w_{1} + x_{2}w_{2} + ... x_{n}w_{n} = \sum x_{i}w_{i} \gt \theta
 
 #+CAPTION: AUTHOR: By Perceptron. Mitchell, Machine Learning, p87.
 [[https://upload.wikimedia.org/wikipedia/commons/f/ff/Rosenblattperceptron.png]]
-Source: https://nl.wikipedia.org/wiki/Perceptron
+
+
+Source: [[https://nl.wikipedia.org/wiki/Perceptron]]
 
 [[../wiki/resources/Rosenblattperceptron.png]]
 
@@ -121,3 +126,23 @@ Source: https://nl.wikipedia.org/wiki/Perceptron
 - Men et nettverk med kun 2-lag kan ikke lære en xor-funksjon (kun lineært separerbare problem).
 - Førte videre til backpropagationalgoritmen i 1986, som kan løse f.eks xor.
 
+** Læringsparadigmer
+Tre hovedtyper:
+- Supervised learning (veiledet læring)
+  - Et inputmønster blir presentert i tillegg til en output (target/label) som man ønsker.
+- Unsupervised learning (ikke-veiledet læring)
+  - Læringen baserer seg på selvorganisering i nettverket.
+- Reinforcement learning (forsterkende læring)
+  - Forsterkende læring går ut på at maskiner eller programvare, agenter, prøver å finne løsningen til et problem ved å definere den ideelle løsningen innenfor en bestemt kontekst, og så gir belønninger eller straff for hvorvidt oppførselen fører agenten nærmere eller lengre fra løsningen.
+
+** ANN i bruk
+
+- Spesifiser hva input og output fra netverket skal være
+- Forskjellige mønstre (data) må representeres
+- Topologi og størrelse på nettverket må bestemmes:
+  - Antall enheter
+  - Full eller delvis forbindelse?
+  - Antall lag
+  - Nodenes aktiveringsfunksjon må bestemmes
+  - Læringsalgoritme må bestemmes
+  - Læringsparametre må bestemmes eksperimentelt (læringsrate, momentum, iterasjoner)
