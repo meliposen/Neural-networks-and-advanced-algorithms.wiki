@@ -99,7 +99,7 @@ Noen av utfordringene samtidighet:
 - Første model av et "nevron" - 1943 (McColloch og Pitts)
 - Første ANN - 1957 (Rosenblatt)
 - Nedtur (AI winter) - 1969 (Minsky og Papert)
-- Backpropagation algoritmen - 1986
+- Backpropagationalgoritmen - 1986
 
 ** Kunstig nevron
 
@@ -113,3 +113,7 @@ Hver vekt (w_{i}) assosieres med input (x_{i}). Nevronet vil ``fyre'' hvis:
 x_{1}w_{1} + x_{2}w_{2} + ... x_{n}w_{n} = \sum x_{i}w_{i} \gt \theta
 
 [[https://github.com/meliposen/Neural-networks-and-advanced-algorithms/blob/master/wiki/resources/kunstigNevron.png]]
+
+[[../wiki/resources/kunstigNevron.png]]
+
+Man kan trene systemet ved hjelp av en tilbakekobling (feedback)
