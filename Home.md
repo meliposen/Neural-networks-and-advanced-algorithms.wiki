@@ -1,1 +1,1 @@
-Welcome to the Neural-networks-and-advanced-algorithms wiki!
+For avanserte algoritmer, se [magnusdk - avanserte algoritmer](https://github.com/magnusdk/Avanserte-Algoritmer/wiki).
