@@ -6,6 +6,8 @@
 
 [Hopfield](https://github.com/meliposen/Neural-networks-and-advanced-algorithms/wiki/Hopfield)
 
+[BAM-nettverk](https://github.com/meliposen/Neural-networks-and-advanced-algorithms/wiki/BAM)
+
 [Lateral inhibitering](https://github.com/meliposen/Neural-networks-and-advanced-algorithms/wiki/lateral_inhibitering)
 
 [Kohonen](https://github.com/meliposen/Neural-networks-and-advanced-algorithms/wiki/Kohonen)
