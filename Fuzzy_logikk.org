@@ -21,9 +21,13 @@ Mange systemer innen økonomi, transport og telekommunikasjon er altfor kompleks
 - som bruker menneskelig observasjon som input eller som basis for regler
 - som i sin natur er vage, som f.eks helse- og transportsektoren.
 
-** Fordeler ved fuzzy system kontra konvensjonelle
+** Fordeler ved fuzzy system, kontra konvensjonelle
 
 - Trenger færre verdier, regler og beslutninger.
 - Etterligner menneskelig tenkning vha lingvistiske eller ikke-numeriske variabler.
 - Kan relatere output til input uten å nødvendigvis forstå alle variablene som forekommer i systemet, og kan dermed bli mer nøyaktig og stabilt.
-- Enklere å beskrive.
+- Enklere å beskrive og vi trenger ikke ha kjennskap til alle detaljer (og er dermed bra til prototyping!)
+
+** Ulemper ved fuzzy system, kontra konvensjonelle
+
+- Det er vanskelige å lage modellen (selv om det er lett å lage prototypen), fordi systemet krever mer justering før det kan gjøres operativt.
