@@ -1,3 +1,5 @@
+[Om nevrale nett](https://github.com/meliposen/Neural-networks-and-advanced-algorithms/wiki/nevrale-nett)
+
 [Perceptron](https://github.com/meliposen/Neural-networks-and-advanced-algorithms/wiki/Perceptron)
 
 [Adaline](https://github.com/meliposen/Neural-networks-and-advanced-algorithms/wiki/Adaline)
