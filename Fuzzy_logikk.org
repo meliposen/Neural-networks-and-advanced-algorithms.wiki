@@ -1,0 +1,29 @@
+* Fuzzy logikk
+
+I vanlig utsagnslogikk er et utsagn (proposisjon) enten sann eller usann. Samme utsagn kan være "sann" i en situasjon og "usann" i en annen (f.eks "eplet er rødt", er sant når du har et rødt eple, men usant hvis du har et grønt eple). Denne logikken kalles, crisp eller binær.
+
+I fuzzy logikk kan et utsagn ha sannhetsverdi mellom 0 og 1. "I morgen blir det regn", er et eksempel på fuzzy logikk, siden utsagnet har en grad av usikkerhet, f.eks o.8 i stedet for 1. Derfor kan vi si at fuzzy logikk ligger nærmere den /menneskelige/ resonneringsmåten. 
+
+Hvordan vil du programmere et tog til å start og bremse så jevnt og forsiktig av det er behagelig for passasjerene? Denne /komplekse/ og /dynamiske/ situasjonen beskrives bedre med /ord/ enn med /matematikk/. Den virkelige verden er "fuzzy" og fuzzy logikk lar deg behandle reelle situasjoner på en robust og fleksibel måte, ved å tillate svar mellom ja og nei, (f.eks litt, noe, mesteparten, osv). Med fuzzy logikk får vi en /bedre modell/ av virkeligheten.
+
+*Egenskaper ved fuzzy logikk:*
+
+- den er ordbasert, ikke tallbasert (f.eks. varm, ikke 22*C)
+- den gir ikke-lineær forandring (helhet er mer enn sum av delene)
+- den er analog (tvetydig), ikke digital (ja/nei)
+
+Mange systemer innen økonomi, transport og telekommunikasjon er altfor komplekse til at de kan medelleres med enkle matematiske modeller. Til å modellere slike system brukes i dag teori fra fuzzy logikk. 
+
+*Fuzzy logikk anvendes i system:*
+
+- som kontrolleres av menneskelige eksperter
+- med kompleks og kontinuerlig input og output
+- som bruker menneskelig observasjon som input eller som basis for regler
+- som i sin natur er vage, som f.eks helse- og transportsektoren.
+
+** Fordeler ved fuzzy system kontra konvensjonelle
+
+- Trenger færre verdier, regler og beslutninger.
+- Etterligner menneskelig tenkning vha lingvistiske eller ikke-numeriske variabler.
+- Kan relatere output til input uten å nødvendigvis forstå alle variablene som forekommer i systemet, og kan dermed bli mer nøyaktig og stabilt.
+- Enklere å beskrive.
