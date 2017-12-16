@@ -34,5 +34,6 @@ Mange systemer innen økonomi, transport og telekommunikasjon er altfor kompleks
 
 ** Fuzzy mengder
 I klassisk (crisp) mengdeteori er en mengde definert som en samling av objekter der et element x enten kan tilhøre en mengde A eller ikke.
+
 Eksempel: (Av Terje Kristensen)
 [[https://github.com/meliposen/Neural-networks-and-advanced-algorithms/blob/master/wiki/resources/fuzzyMengde.png]]
