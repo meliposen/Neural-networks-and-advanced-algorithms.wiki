@@ -27,4 +27,13 @@ Hvert nevron får en gitt aktivering (input). Et nevron oppdateres om gangen og 
 Vektene i et Hopfield nettverk er forhåndsbestemt. De er satt basert på de inputene vi vil at nettverket skal lagre. Dette blir gjort ved hjelp av <img src="http://latex.codecogs.com/gif.latex?w_{ji}&space;=&space;\sum&space;(2ap_{i}-1)&space;(2ap_{j}-1)" title="w_{ji} = \sum (2ap_{i}-1) (2ap_{j}-1)" />.
 En gitt vekt er da altså summen av alle mønstrene som skal bli lagret. Legg merke til at <img src="http://latex.codecogs.com/gif.latex?2x-1\in&space;\left&space;\{&space;0,1&space;\right&space;\}" title="2x-1\in \left \{ 0,1 \right \}" />.
 
-Når to vekter er forskjellige, altså 1 og -1, så vil resultatet bli -1. ellers vil resultatet bli 1 (-1 * -1, eller 1 * 1)
+Når to noder er forskjellige, altså 1 og -1, så vil resultatet bli -1. ellers vil resultatet bli 1 (enten (-1)*(-1) eller 1*1).
+
+## Svakheter ved hopfield nettverk
+
+ - Man kan få falske resultater, dvs. resultater som ikke originalt er lagret i nettverket.
+ - Et lagret mønster er representert som en minimums-punkt. Et lagret mønster med et dypere minimum vil bli valgt oftere enn et mønster med et ikke like dypt minimum.
+
+For å kompensere for disse svakhetene foreslo Hopfield at vi bruker denne formelen for å beregne forandring av vektene: <img src="http://latex.codecogs.com/gif.latex?\Delta&space;w_{ji}=-\epsilon&space;(2ap_{j}-1)(2ap_{i}-1),&space;0&space;<&space;\epsilon&space;\ll&space;1" title="\Delta w_{ji}=-\epsilon (2ap_{j}-1)(2ap_{i}-1), 0 < \epsilon \ll 1" />.
+
+Dersom to mønstre er ortogonale, dvs. at kryssproduktet mellom dem er 0, så kan man få til en eksakt tilbakekalling (side 21  i lecture6).
