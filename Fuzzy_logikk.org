@@ -30,4 +30,9 @@ Mange systemer innen økonomi, transport og telekommunikasjon er altfor kompleks
 
 ** Ulemper ved fuzzy system, kontra konvensjonelle
 
-- Det er vanskelige å lage modellen (selv om det er lett å lage prototypen), fordi systemet krever mer justering før det kan gjøres operativt.
+- Det er vanskelige å lage modell for det endelige systemet (selv om det er lett å lage prototypen), fordi systemet krever mer justering før det kan gjøres operativt.
+
+** Fuzzy mengder
+I klassisk (crisp) mengdeteori er en mengde definert som en samling av objekter der et element x enten kan tilhøre en mengde A eller ikke.
+Eksempel:
+[[https://github.com/meliposen/Neural-networks-and-advanced-algorithms/blob/master/wiki/resources/fuzzyMengde.png]]
