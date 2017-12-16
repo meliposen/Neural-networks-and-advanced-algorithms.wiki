@@ -25,7 +25,7 @@ Method depends on layer. But involves the derivative of the activation function 
 
 For output layer: <img src="https://latex.codecogs.com/gif.latex?\delta_{j}&space;=&space;(t_{j}-a_{j})f'(S_{j}))" title="\delta_{j} = (t_{j}-a_{j})f'(S_{j}))" />
 
-For hidden layer:<img src="https://latex.codecogs.com/gif.latex?\delta_{j}&space;=&space;\sum_{k}^{}\delta_{k}w_{kj}(f'(S_{j}))" title="\delta_{j} = \sum_{k}^{}\delta_{k}w_{kj}(f'(S_{j}))" />
+For hidden layer:<img src="https://latex.codecogs.com/gif.latex?\delta_{j}&space;=&space;\sum_{k}^{ }\delta_{k}w_{kj}(f'(S_{j}))" title="\delta_{j} = \sum_{k}^{}\delta_{k}w_{kj}(f'(S_{j}))" />
 
 ### Weight correction:
 Weight change:
