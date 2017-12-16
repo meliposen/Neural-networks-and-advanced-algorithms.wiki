@@ -37,3 +37,5 @@ Når to noder er forskjellige, altså 1 og -1, så vil resultatet bli -1. ellers
 For å kompensere for disse svakhetene foreslo Hopfield at vi bruker denne formelen for å beregne forandring av vektene: <img src="http://latex.codecogs.com/gif.latex?\Delta&space;w_{ji}=-\epsilon&space;(2ap_{j}-1)(2ap_{i}-1),&space;0&space;<&space;\epsilon&space;\ll&space;1" title="\Delta w_{ji}=-\epsilon (2ap_{j}-1)(2ap_{i}-1), 0 < \epsilon \ll 1" />.
 
 Dersom to mønstre er ortogonale, dvs. at kryssproduktet mellom dem er 0, så kan man få til en eksakt tilbakekalling (side 21  i lecture6).
+
+Man kan maksimalt lagre opp til <img src="http://latex.codecogs.com/gif.latex?0.15&space;*&space;N" title="0.15 * N" /> mønstre i et Hopfield nettverk, hvor N er antall noder. Dette har blitt vist ved hjelp av eksperimentasjon. For et bipolart Hopfield nettverk kan maksimum antall forskjellige tilstander lagret være <img src="http://latex.codecogs.com/gif.latex?\frac{N}{2}log_{2}N" title="\frac{N}{2}log_{2}N" />.
