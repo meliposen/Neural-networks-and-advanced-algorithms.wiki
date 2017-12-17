@@ -27,7 +27,7 @@ Hvert nevron får en gitt aktivering (input). Et nevron oppdateres om gangen og 
 Vektene i et Hopfield nettverk er forhåndsbestemt. De er satt basert på de inputene vi vil at nettverket skal lagre. Dette blir gjort ved hjelp av <img src="http://latex.codecogs.com/gif.latex?w_{ji}&space;=&space;\sum&space;(2ap_{i}-1)&space;(2ap_{j}-1)" title="w_{ji} = \sum (2ap_{i}-1) (2ap_{j}-1)" />.
 En gitt vekt er da altså summen av alle mønstrene som skal bli lagret. Legg merke til at <img src="http://latex.codecogs.com/gif.latex?2x-1\in&space;\left&space;\{&space;0,1&space;\right&space;\}" title="2x-1\in \left \{ 0,1 \right \}" />.
 
-Når to noder er forskjellige, altså 1 og -1, så vil resultatet bli -1. ellers vil resultatet bli 1 (enten (-1)*(-1) eller 1*1).
+Når to noder er forskjellige, altså 1 og -1, så vil resultatet bli -1. ellers vil resultatet bli 1 (enten (-1)(-1) eller (1)(1)).
 
 ## Svakheter ved hopfield nettverk
 
