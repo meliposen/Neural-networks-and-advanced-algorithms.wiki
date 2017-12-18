@@ -1,4 +1,4 @@
-# Counter propagation
+# Counterpropagation
 
 Prinsipp: Man kan kombinere flere forskjellige typer nettverk for hvert lag istedenfor å bare bruke et paradigme for hele nettverket.
 
