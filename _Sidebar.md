@@ -14,7 +14,7 @@
 
 [Kohonen](https://github.com/meliposen/Neural-networks-and-advanced-algorithms/wiki/Kohonen)
 
-[Counter propagation](https://github.com/meliposen/Neural-networks-and-advanced-algorithms/wiki/Counter_propagation)
+[Counterpropagation](https://github.com/meliposen/Neural-networks-and-advanced-algorithms/wiki/Counter_propagation)
 
 [Fuzzy logikk](https://github.com/meliposen/Neural-networks-and-advanced-algorithms/wiki/Fuzzy_logikk)
 
