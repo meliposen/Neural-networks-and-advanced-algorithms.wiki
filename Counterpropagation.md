@@ -1,6 +1,6 @@
 # Counter propagation
 
-Prinsipp: Man kan kombinere flere forskjellige typer nettverk for hvert lag istedenfor å bare bruke en paradigme for hele nettverket.
+Prinsipp: Man kan kombinere flere forskjellige typer nettverk for hvert lag istedenfor å bare bruke et paradigme for hele nettverket.
 
 Kombinasjon av et Kohonen-lag og et Grossberg-lag.
 
